@@ -568,6 +568,25 @@
         <button class="proj-toggle" type="button" aria-label="Toggle summary">Summary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
       </div>
 
+      <div class="project-card reveal" tabindex="0">
+        <div class="proj-label">Modelling · Soil Carbon</div>
+        <h3 class="proj-name">Microbial Traits &amp; Moisture Model</h3>
+        <p class="proj-teaser">A small two-group model of how community composition changes decomposition along a moisture gradient. Click for the summary.</p>
+        <div class="proj-details"><div>
+          <div class="proj-thumb"><img src="assets/projects/moisture-model-gradient.png" alt="Cumulative CO2 and litter decomposed against soil moisture for five starting community compositions" loading="lazy"></div>
+          <p class="proj-desc"><span class="proj-lead">A conceptual model showing that, at the same total biomass, the mix of high-yield and drought-tolerant microbes can change decomposition in opposite directions in dry and wet soil.</span> Two microbial groups that differ only in growth yield and drought tolerance share a litter carbon pool in a system of ODEs solved with SciPy. Decomposition favours the stress-tolerant community in dry soil and the high-yield community in wet soil, with a crossover near a relative saturation of 0.55. Carbon conservation is tested, a trait ablation shows which trait drives which side, and a one-at-a-time sensitivity analysis shows that the direction holds when any parameter changes by 25%, though the size does not. The model is conceptual: parameters are illustrative, not fitted, and nothing is validated against measurements.</p>
+          <div class="proj-stats">
+            <div class="proj-stat"><b>0.55</b>Relative saturation where the advantage flips</div>
+            <div class="proj-stat"><b>12</b>Parameters varied by ±25%; the direction never changed</div>
+          </div>
+          <div class="proj-tags">
+            <span>Python</span><span>SciPy</span><span>ODE Modelling</span><span>Sensitivity Analysis</span>
+          </div>
+          <a class="proj-github-link" href="https://github.com/jndakotsu/microbial-traits-moisture-model" target="_blank" rel="noopener">View full repository on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+        </div></div>
+        <button class="proj-toggle" type="button" aria-label="Toggle summary">Summary <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+      </div>
+
       <div class="project-card reveal in-progress" tabindex="0">
         <div class="proj-label">Bioinformatics · 16S Amplicon Metagenomics</div>
         <h3 class="proj-name">Compost Bucket Microbiome Comparison</h3>
