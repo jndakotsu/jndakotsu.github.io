@@ -192,6 +192,9 @@
     text-decoration:none;color:var(--text);max-width:720px;transition:border-color .25s ease, transform .2s ease;}
   .pub-featured:hover{border-color:var(--accent);transform:translateY(-2px);}
   .pub-static:hover{border-color:var(--border);transform:none;}
+  .pub-media{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:24px;align-items:start;}
+  .pub-media img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--border-soft);}
+  @media (max-width:700px){.pub-media{grid-template-columns:1fr;} .pub-media img{order:-1;}}
   .pub-status{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;}
   .pub-title{font-size:1rem;font-weight:500;margin:0 0 8px;line-height:1.55;font-family:var(--font-display);}
   .pub-meta{font-size:.82rem;color:var(--text-muted);font-family:var(--font-mono);margin:0 0 16px;}
@@ -462,6 +465,16 @@
       <p class="pub-meta">Akpor, O.B., Ndakotsu, J., Evbuomwan, I.O., Olaolu, T.D., &amp; Osemwegie, O.O. — Scientific African, 14, e01001</p>
       <div class="proj-cta">Read the paper <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></div>
     </a>
+    <div class="pub-featured pub-static reveal" style="margin-top:16px;">
+      <div class="pub-media">
+        <div>
+          <div class="pub-status published">Conference Oral Presentation · 2026</div>
+          <p class="pub-title">Fortified swine dung amendments as modulators of soil microbial properties and functional dynamics: Implications for micronutrient concentration in maize tissue</p>
+          <p class="pub-meta" style="margin-bottom:0;">Ndakotsu, J., Fagbola, O., Ezaka, E., &amp; Ojo, O.A. — 50th Annual Conference of the Soil Science Society of Nigeria (SSSN), University of Ilorin, Kwara State</p>
+        </div>
+        <img src="assets/photos/sssn-presentation.jpg" alt="Joshua Ndakotsu presenting at a lectern beside a projected title slide at the 50th Annual Conference of the Soil Science Society of Nigeria" width="1000" height="750" loading="lazy">
+      </div>
+    </div>
     <p class="pub-note reveal">Plus a review under peer review at Discover Agriculture.</p>
   </section>
 
